@@ -1,0 +1,89 @@
+:root {
+  --color-bg-light: #e3f2fd;
+  --color-bg-dark: #121212;
+  --color-text-light: #0d47a1;
+  --color-text-dark: #ffffff;
+}
+.theme-light {
+  background: var(--color-bg-light);
+  color: var(--color-text-light);
+}
+.theme-dark {
+  background: var(--color-bg-dark);
+  color: var(--color-text-dark);
+}
+body.theme-dark button,
+body.theme-dark input,
+body.theme-dark select {
+  background: #333333;
+  color: #ffffff;
+  border-color: #555555;
+}
+body.theme-dark .tarjeta-producto {
+  background: #1e1e1e !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+body.theme-dark .admin-panel,
+body.theme-dark .admin-panel * {
+  background: #1e1e1e !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+body.theme-dark .dashboard-dark,
+body.theme-dark .dashboard-dark * {
+  background: #1e1e1e !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+/* Additional styles for a modern look */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  border-radius: 8px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.tarjeta-producto {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 16px;
+  margin: 8px;
+  transition: box-shadow 0.3s;
+}
+
+.tarjeta-producto:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+body.theme-dark .tarjeta-producto {
+  box-shadow: 0 4px 12px rgba(255,255,255,0.1);
+}
+
+body.theme-dark .tarjeta-producto:hover {
+  box-shadow: 0 6px 20px rgba(255,255,255,0.2);
+}
+
+input, select {
+  border-radius: 6px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+body.theme-dark input, body.theme-dark select {
+  border-color: #555555;
+}
